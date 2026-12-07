@@ -1,0 +1,11 @@
+{
+ "duration_s": 62.269,
+ "flash": [284, 288],
+ "fps": 30,
+ "note": "1 hook crate parachute golden, 2 walk to fighter, 3 Spitfire bailout parachute, 4 hospital repaired leg escape, 5 radio officers refusal, 6 Blenheim leg drop, 7 courier shoe analogy, 8 Colditz, 9 callback golden walk",
+ "shots": [
+  {"id":1,"a":0,"b":284},{"id":2,"a":284,"b":619},{"id":3,"a":619,"b":958},
+  {"id":4,"a":958,"b":1123},{"id":5,"a":1123,"b":1355},{"id":6,"a":1355,"b":1462},
+  {"id":7,"a":1462,"b":1604},{"id":8,"a":1604,"b":1717},{"id":9,"a":1717,"b":1868}
+ ]
+}

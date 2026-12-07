@@ -1,0 +1,1172 @@
+[
+ {
+  "word": "In",
+  "start": 0.0,
+  "end": 0.148
+ },
+ {
+  "word": "nineteen",
+  "start": 0.188,
+  "end": 0.634
+ },
+ {
+  "word": "forty-one,",
+  "start": 0.674,
+  "end": 1.218
+ },
+ {
+  "word": "enemy",
+  "start": 1.258,
+  "end": 1.555
+ },
+ {
+  "word": "pilots",
+  "start": 1.595,
+  "end": 1.941
+ },
+ {
+  "word": "politely",
+  "start": 1.981,
+  "end": 2.426
+ },
+ {
+  "word": "asked",
+  "start": 2.466,
+  "end": 2.763
+ },
+ {
+  "word": "Britain",
+  "start": 2.803,
+  "end": 3.199
+ },
+ {
+  "word": "to",
+  "start": 3.239,
+  "end": 3.387
+ },
+ {
+  "word": "parachute",
+  "start": 3.427,
+  "end": 3.922
+ },
+ {
+  "word": "a",
+  "start": 3.962,
+  "end": 4.061
+ },
+ {
+  "word": "spare",
+  "start": 4.101,
+  "end": 4.398
+ },
+ {
+  "word": "leg",
+  "start": 4.438,
+  "end": 4.635
+ },
+ {
+  "word": "to",
+  "start": 4.675,
+  "end": 4.824
+ },
+ {
+  "word": "their",
+  "start": 4.864,
+  "end": 5.161
+ },
+ {
+  "word": "prisoner.",
+  "start": 5.201,
+  "end": 5.695
+ },
+ {
+  "word": "The",
+  "start": 5.695,
+  "end": 5.883
+ },
+ {
+  "word": "prisoner",
+  "start": 5.923,
+  "end": 6.344
+ },
+ {
+  "word": "was",
+  "start": 6.384,
+  "end": 6.571
+ },
+ {
+  "word": "Douglas",
+  "start": 6.611,
+  "end": 6.986
+ },
+ {
+  "word": "Bader,",
+  "start": 7.026,
+  "end": 7.354
+ },
+ {
+  "word": "and",
+  "start": 7.394,
+  "end": 7.581
+ },
+ {
+  "word": "he",
+  "start": 7.621,
+  "end": 7.762
+ },
+ {
+  "word": "was",
+  "start": 7.802,
+  "end": 7.989
+ },
+ {
+  "word": "already",
+  "start": 8.029,
+  "end": 8.404
+ },
+ {
+  "word": "planning",
+  "start": 8.444,
+  "end": 8.865
+ },
+ {
+  "word": "to",
+  "start": 8.905,
+  "end": 9.046
+ },
+ {
+  "word": "escape.",
+  "start": 9.086,
+  "end": 9.46
+ },
+ {
+  "word": "Bader",
+  "start": 9.46,
+  "end": 9.758
+ },
+ {
+  "word": "had",
+  "start": 9.798,
+  "end": 9.997
+ },
+ {
+  "word": "lost",
+  "start": 10.037,
+  "end": 10.285
+ },
+ {
+  "word": "both",
+  "start": 10.325,
+  "end": 10.573
+ },
+ {
+  "word": "legs",
+  "start": 10.613,
+  "end": 10.861
+ },
+ {
+  "word": "in",
+  "start": 10.901,
+  "end": 11.05
+ },
+ {
+  "word": "a",
+  "start": 11.09,
+  "end": 11.189
+ },
+ {
+  "word": "flying",
+  "start": 11.229,
+  "end": 11.576
+ },
+ {
+  "word": "crash",
+  "start": 11.616,
+  "end": 11.914
+ },
+ {
+  "word": "in",
+  "start": 11.954,
+  "end": 12.103
+ },
+ {
+  "word": "nineteen",
+  "start": 12.143,
+  "end": 12.59
+ },
+ {
+  "word": "thirty-one.",
+  "start": 12.63,
+  "end": 13.225
+ },
+ {
+  "word": "He",
+  "start": 13.225,
+  "end": 13.302
+ },
+ {
+  "word": "learned",
+  "start": 13.342,
+  "end": 13.545
+ },
+ {
+  "word": "to",
+  "start": 13.585,
+  "end": 13.662
+ },
+ {
+  "word": "walk,",
+  "start": 13.702,
+  "end": 13.855
+ },
+ {
+  "word": "dance",
+  "start": 13.895,
+  "end": 14.047
+ },
+ {
+  "word": "and",
+  "start": 14.087,
+  "end": 14.189
+ },
+ {
+  "word": "fly",
+  "start": 14.229,
+  "end": 14.331
+ },
+ {
+  "word": "with",
+  "start": 14.371,
+  "end": 14.498
+ },
+ {
+  "word": "artificial",
+  "start": 14.538,
+  "end": 14.819
+ },
+ {
+  "word": "legs,",
+  "start": 14.859,
+  "end": 15.011
+ },
+ {
+  "word": "then",
+  "start": 15.051,
+  "end": 15.179
+ },
+ {
+  "word": "fought",
+  "start": 15.219,
+  "end": 15.397
+ },
+ {
+  "word": "his",
+  "start": 15.437,
+  "end": 15.539
+ },
+ {
+  "word": "way",
+  "start": 15.579,
+  "end": 15.681
+ },
+ {
+  "word": "back",
+  "start": 15.721,
+  "end": 15.848
+ },
+ {
+  "word": "into",
+  "start": 15.888,
+  "end": 16.015
+ },
+ {
+  "word": "the",
+  "start": 16.055,
+  "end": 16.157
+ },
+ {
+  "word": "Royal",
+  "start": 16.197,
+  "end": 16.35
+ },
+ {
+  "word": "Air",
+  "start": 16.39,
+  "end": 16.492
+ },
+ {
+  "word": "Force.",
+  "start": 16.532,
+  "end": 16.71
+ },
+ {
+  "word": "By",
+  "start": 16.71,
+  "end": 16.921
+ },
+ {
+  "word": "nineteen",
+  "start": 16.961,
+  "end": 17.593
+ },
+ {
+  "word": "forty-one",
+  "start": 17.633,
+  "end": 18.336
+ },
+ {
+  "word": "he",
+  "start": 18.376,
+  "end": 18.586
+ },
+ {
+  "word": "commanded",
+  "start": 18.626,
+  "end": 19.329
+ },
+ {
+  "word": "a",
+  "start": 19.369,
+  "end": 19.509
+ },
+ {
+  "word": "Spitfire",
+  "start": 19.549,
+  "end": 20.182
+ },
+ {
+  "word": "wing.",
+  "start": 20.222,
+  "end": 20.643
+ },
+ {
+  "word": "On",
+  "start": 20.643,
+  "end": 20.783
+ },
+ {
+  "word": "the",
+  "start": 20.823,
+  "end": 21.01
+ },
+ {
+  "word": "ninth",
+  "start": 21.05,
+  "end": 21.33
+ },
+ {
+  "word": "of",
+  "start": 21.37,
+  "end": 21.51
+ },
+ {
+  "word": "August,",
+  "start": 21.55,
+  "end": 21.924
+ },
+ {
+  "word": "his",
+  "start": 21.964,
+  "end": 22.151
+ },
+ {
+  "word": "aircraft",
+  "start": 22.191,
+  "end": 22.611
+ },
+ {
+  "word": "was",
+  "start": 22.651,
+  "end": 22.838
+ },
+ {
+  "word": "brought",
+  "start": 22.878,
+  "end": 23.251
+ },
+ {
+  "word": "down",
+  "start": 23.291,
+  "end": 23.525
+ },
+ {
+  "word": "over",
+  "start": 23.565,
+  "end": 23.798
+ },
+ {
+  "word": "France.",
+  "start": 23.838,
+  "end": 24.212
+ },
+ {
+  "word": "As",
+  "start": 24.212,
+  "end": 24.321
+ },
+ {
+  "word": "he",
+  "start": 24.361,
+  "end": 24.47
+ },
+ {
+  "word": "bailed",
+  "start": 24.51,
+  "end": 24.764
+ },
+ {
+  "word": "out,",
+  "start": 24.804,
+  "end": 24.985
+ },
+ {
+  "word": "his",
+  "start": 25.025,
+  "end": 25.171
+ },
+ {
+  "word": "right",
+  "start": 25.211,
+  "end": 25.428
+ },
+ {
+  "word": "artificial",
+  "start": 25.468,
+  "end": 25.868
+ },
+ {
+  "word": "leg",
+  "start": 25.908,
+  "end": 26.053
+ },
+ {
+  "word": "stayed",
+  "start": 26.093,
+  "end": 26.347
+ },
+ {
+  "word": "trapped,",
+  "start": 26.387,
+  "end": 26.714
+ },
+ {
+  "word": "until",
+  "start": 26.754,
+  "end": 26.971
+ },
+ {
+  "word": "its",
+  "start": 27.011,
+  "end": 27.157
+ },
+ {
+  "word": "strap",
+  "start": 27.197,
+  "end": 27.414
+ },
+ {
+  "word": "snapped.",
+  "start": 27.454,
+  "end": 27.781
+ },
+ {
+  "word": "He",
+  "start": 27.781,
+  "end": 27.998
+ },
+ {
+  "word": "was",
+  "start": 28.038,
+  "end": 28.328
+ },
+ {
+  "word": "captured",
+  "start": 28.368,
+  "end": 29.019
+ },
+ {
+  "word": "and",
+  "start": 29.059,
+  "end": 29.349
+ },
+ {
+  "word": "taken",
+  "start": 29.389,
+  "end": 29.823
+ },
+ {
+  "word": "to",
+  "start": 29.863,
+  "end": 30.08
+ },
+ {
+  "word": "hospital",
+  "start": 30.12,
+  "end": 30.772
+ },
+ {
+  "word": "at",
+  "start": 30.812,
+  "end": 31.029
+ },
+ {
+  "word": "Saint-Omer.",
+  "start": 31.069,
+  "end": 31.938
+ },
+ {
+  "word": "Luckily,",
+  "start": 31.938,
+  "end": 32.171
+ },
+ {
+  "word": "German",
+  "start": 32.211,
+  "end": 32.392
+ },
+ {
+  "word": "soldiers",
+  "start": 32.432,
+  "end": 32.666
+ },
+ {
+  "word": "found",
+  "start": 32.706,
+  "end": 32.861
+ },
+ {
+  "word": "the",
+  "start": 32.901,
+  "end": 33.005
+ },
+ {
+  "word": "battered",
+  "start": 33.045,
+  "end": 33.278
+ },
+ {
+  "word": "leg",
+  "start": 33.318,
+  "end": 33.422
+ },
+ {
+  "word": "in",
+  "start": 33.462,
+  "end": 33.54
+ },
+ {
+  "word": "a",
+  "start": 33.58,
+  "end": 33.631
+ },
+ {
+  "word": "field",
+  "start": 33.671,
+  "end": 33.827
+ },
+ {
+  "word": "and",
+  "start": 33.867,
+  "end": 33.971
+ },
+ {
+  "word": "repaired",
+  "start": 34.011,
+  "end": 34.244
+ },
+ {
+  "word": "it.",
+  "start": 34.284,
+  "end": 34.388
+ },
+ {
+  "word": "Unluckily",
+  "start": 34.388,
+  "end": 34.697
+ },
+ {
+  "word": "for",
+  "start": 34.737,
+  "end": 34.861
+ },
+ {
+  "word": "them,",
+  "start": 34.901,
+  "end": 35.087
+ },
+ {
+  "word": "Bader",
+  "start": 35.127,
+  "end": 35.313
+ },
+ {
+  "word": "used",
+  "start": 35.353,
+  "end": 35.508
+ },
+ {
+  "word": "it",
+  "start": 35.548,
+  "end": 35.641
+ },
+ {
+  "word": "to",
+  "start": 35.681,
+  "end": 35.773
+ },
+ {
+  "word": "climb",
+  "start": 35.813,
+  "end": 35.999
+ },
+ {
+  "word": "down",
+  "start": 36.039,
+  "end": 36.194
+ },
+ {
+  "word": "a",
+  "start": 36.234,
+  "end": 36.296
+ },
+ {
+  "word": "rope",
+  "start": 36.336,
+  "end": 36.491
+ },
+ {
+  "word": "of",
+  "start": 36.531,
+  "end": 36.624
+ },
+ {
+  "word": "bedsheets",
+  "start": 36.664,
+  "end": 36.974
+ },
+ {
+  "word": "and",
+  "start": 37.014,
+  "end": 37.137
+ },
+ {
+  "word": "escape.",
+  "start": 37.177,
+  "end": 37.425
+ },
+ {
+  "word": "He",
+  "start": 37.425,
+  "end": 37.51
+ },
+ {
+  "word": "was",
+  "start": 37.55,
+  "end": 37.663
+ },
+ {
+  "word": "recaptured,",
+  "start": 37.703,
+  "end": 38.041
+ },
+ {
+  "word": "but",
+  "start": 38.081,
+  "end": 38.194
+ },
+ {
+  "word": "the",
+  "start": 38.234,
+  "end": 38.347
+ },
+ {
+  "word": "Germans",
+  "start": 38.387,
+  "end": 38.612
+ },
+ {
+  "word": "still",
+  "start": 38.652,
+  "end": 38.822
+ },
+ {
+  "word": "radioed",
+  "start": 38.862,
+  "end": 39.087
+ },
+ {
+  "word": "Britain:",
+  "start": 39.127,
+  "end": 39.381
+ },
+ {
+  "word": "send",
+  "start": 39.421,
+  "end": 39.562
+ },
+ {
+  "word": "a",
+  "start": 39.602,
+  "end": 39.658
+ },
+ {
+  "word": "new",
+  "start": 39.698,
+  "end": 39.811
+ },
+ {
+  "word": "leg",
+  "start": 39.851,
+  "end": 39.964
+ },
+ {
+  "word": "by",
+  "start": 40.004,
+  "end": 40.089
+ },
+ {
+  "word": "parachute,",
+  "start": 40.129,
+  "end": 40.439
+ },
+ {
+  "word": "and",
+  "start": 40.479,
+  "end": 40.592
+ },
+ {
+  "word": "the",
+  "start": 40.632,
+  "end": 40.745
+ },
+ {
+  "word": "delivery",
+  "start": 40.785,
+  "end": 41.038
+ },
+ {
+  "word": "aircraft",
+  "start": 41.078,
+  "end": 41.332
+ },
+ {
+  "word": "would",
+  "start": 41.372,
+  "end": 41.542
+ },
+ {
+  "word": "get",
+  "start": 41.582,
+  "end": 41.694
+ },
+ {
+  "word": "safe",
+  "start": 41.734,
+  "end": 41.875
+ },
+ {
+  "word": "passage.",
+  "start": 41.915,
+  "end": 42.169
+ },
+ {
+  "word": "Britain",
+  "start": 42.169,
+  "end": 42.779
+ },
+ {
+  "word": "refused",
+  "start": 42.819,
+  "end": 43.429
+ },
+ {
+  "word": "the",
+  "start": 43.469,
+  "end": 43.774
+ },
+ {
+  "word": "propaganda",
+  "start": 43.814,
+  "end": 44.653
+ },
+ {
+  "word": "gift.",
+  "start": 44.693,
+  "end": 45.151
+ },
+ {
+  "word": "Instead,",
+  "start": 45.151,
+  "end": 45.368
+ },
+ {
+  "word": "on",
+  "start": 45.408,
+  "end": 45.481
+ },
+ {
+  "word": "the",
+  "start": 45.521,
+  "end": 45.617
+ },
+ {
+  "word": "nineteenth",
+  "start": 45.657,
+  "end": 45.923
+ },
+ {
+  "word": "of",
+  "start": 45.963,
+  "end": 46.035
+ },
+ {
+  "word": "August,",
+  "start": 46.075,
+  "end": 46.268
+ },
+ {
+  "word": "a",
+  "start": 46.308,
+  "end": 46.357
+ },
+ {
+  "word": "Blenheim",
+  "start": 46.397,
+  "end": 46.614
+ },
+ {
+  "word": "bomber",
+  "start": 46.654,
+  "end": 46.823
+ },
+ {
+  "word": "dropped",
+  "start": 46.863,
+  "end": 47.056
+ },
+ {
+  "word": "the",
+  "start": 47.096,
+  "end": 47.193
+ },
+ {
+  "word": "crated",
+  "start": 47.233,
+  "end": 47.402
+ },
+ {
+  "word": "leg",
+  "start": 47.442,
+  "end": 47.538
+ },
+ {
+  "word": "by",
+  "start": 47.578,
+  "end": 47.651
+ },
+ {
+  "word": "parachute",
+  "start": 47.691,
+  "end": 47.932
+ },
+ {
+  "word": "during",
+  "start": 47.972,
+  "end": 48.141
+ },
+ {
+  "word": "a",
+  "start": 48.181,
+  "end": 48.229
+ },
+ {
+  "word": "bombing",
+  "start": 48.269,
+  "end": 48.463
+ },
+ {
+  "word": "mission.",
+  "start": 48.503,
+  "end": 48.72
+ },
+ {
+  "word": "It",
+  "start": 48.72,
+  "end": 48.849
+ },
+ {
+  "word": "was",
+  "start": 48.889,
+  "end": 49.062
+ },
+ {
+  "word": "like",
+  "start": 49.102,
+  "end": 49.318
+ },
+ {
+  "word": "a",
+  "start": 49.358,
+  "end": 49.444
+ },
+ {
+  "word": "courier",
+  "start": 49.484,
+  "end": 49.83
+ },
+ {
+  "word": "delivering",
+  "start": 49.87,
+  "end": 50.344
+ },
+ {
+  "word": "one",
+  "start": 50.384,
+  "end": 50.557
+ },
+ {
+  "word": "spare",
+  "start": 50.597,
+  "end": 50.856
+ },
+ {
+  "word": "shoe,",
+  "start": 50.896,
+  "end": 51.155
+ },
+ {
+  "word": "except",
+  "start": 51.195,
+  "end": 51.497
+ },
+ {
+  "word": "both",
+  "start": 51.537,
+  "end": 51.753
+ },
+ {
+  "word": "armies",
+  "start": 51.793,
+  "end": 52.095
+ },
+ {
+  "word": "were",
+  "start": 52.135,
+  "end": 52.351
+ },
+ {
+  "word": "watching",
+  "start": 52.391,
+  "end": 52.78
+ },
+ {
+  "word": "the",
+  "start": 52.82,
+  "end": 52.992
+ },
+ {
+  "word": "doorstep.",
+  "start": 53.032,
+  "end": 53.464
+ },
+ {
+  "word": "Bader",
+  "start": 53.464,
+  "end": 53.591
+ },
+ {
+  "word": "kept",
+  "start": 53.631,
+  "end": 53.737
+ },
+ {
+  "word": "trying",
+  "start": 53.777,
+  "end": 53.926
+ },
+ {
+  "word": "to",
+  "start": 53.966,
+  "end": 54.029
+ },
+ {
+  "word": "escape,",
+  "start": 54.069,
+  "end": 54.239
+ },
+ {
+  "word": "so",
+  "start": 54.279,
+  "end": 54.342
+ },
+ {
+  "word": "his",
+  "start": 54.382,
+  "end": 54.467
+ },
+ {
+  "word": "captors",
+  "start": 54.507,
+  "end": 54.677
+ },
+ {
+  "word": "eventually",
+  "start": 54.717,
+  "end": 54.95
+ },
+ {
+  "word": "confiscated",
+  "start": 54.99,
+  "end": 55.244
+ },
+ {
+  "word": "his",
+  "start": 55.284,
+  "end": 55.369
+ },
+ {
+  "word": "legs",
+  "start": 55.409,
+  "end": 55.515
+ },
+ {
+  "word": "at",
+  "start": 55.555,
+  "end": 55.618
+ },
+ {
+  "word": "night",
+  "start": 55.658,
+  "end": 55.786
+ },
+ {
+  "word": "and",
+  "start": 55.826,
+  "end": 55.91
+ },
+ {
+  "word": "locked",
+  "start": 55.95,
+  "end": 56.099
+ },
+ {
+  "word": "him",
+  "start": 56.139,
+  "end": 56.223
+ },
+ {
+  "word": "in",
+  "start": 56.263,
+  "end": 56.327
+ },
+ {
+  "word": "Colditz",
+  "start": 56.367,
+  "end": 56.537
+ },
+ {
+  "word": "until",
+  "start": 56.577,
+  "end": 56.704
+ },
+ {
+  "word": "nineteen",
+  "start": 56.744,
+  "end": 56.935
+ },
+ {
+  "word": "forty-five.",
+  "start": 56.975,
+  "end": 57.229
+ },
+ {
+  "word": "They",
+  "start": 57.229,
+  "end": 57.605
+ },
+ {
+  "word": "gave",
+  "start": 57.645,
+  "end": 58.021
+ },
+ {
+  "word": "him",
+  "start": 58.061,
+  "end": 58.362
+ },
+ {
+  "word": "a",
+  "start": 58.402,
+  "end": 58.552
+ },
+ {
+  "word": "leg",
+  "start": 58.592,
+  "end": 58.893
+ },
+ {
+  "word": "so",
+  "start": 58.933,
+  "end": 59.158
+ },
+ {
+  "word": "he",
+  "start": 59.198,
+  "end": 59.424
+ },
+ {
+  "word": "could",
+  "start": 59.464,
+  "end": 59.915
+ },
+ {
+  "word": "walk.",
+  "start": 59.955,
+  "end": 60.406
+ },
+ {
+  "word": "Bader",
+  "start": 60.406,
+  "end": 60.563
+ },
+ {
+  "word": "treated",
+  "start": 60.603,
+  "end": 60.812
+ },
+ {
+  "word": "every",
+  "start": 60.852,
+  "end": 61.009
+ },
+ {
+  "word": "leg",
+  "start": 61.049,
+  "end": 61.154
+ },
+ {
+  "word": "they",
+  "start": 61.194,
+  "end": 61.324
+ },
+ {
+  "word": "returned",
+  "start": 61.364,
+  "end": 61.6
+ },
+ {
+  "word": "as",
+  "start": 61.64,
+  "end": 61.718
+ },
+ {
+  "word": "escape",
+  "start": 61.758,
+  "end": 61.941
+ },
+ {
+  "word": "equipment.",
+  "start": 61.981,
+  "end": 62.269
+ }
+]

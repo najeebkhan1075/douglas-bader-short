@@ -1,0 +1,6 @@
+# Build notes
+- Facts verified 2026-12-06 (RAF Memorial Flight Club, Norwich Airport RAF100, Sky HISTORY, Wikipedia, All Who Served): Bader lost both legs Dec 1931 crash, prosthetics, back to RAF, Tangmere Wing Commander 1941; 9 Aug 1941 brought down over France, right prosthetic trapped strap snapped; Saint-Omer hospital, Germans repaired leg found in field, bedsheet escape 18 Aug recaptured; German safe-passage signal refused; 19 Aug 1941 Circus 81 Blenheim dropped crated leg by parachute over Saint-Omer; repeated escapes, legs confiscated at night, Colditz until Apr 1945.
+- Template ada-blackjack-short (its world already carried Bader props: crate/parachute, castle/hospital, runway, fighter/bomber, leg prop); retimed to this voice.
+- Script 234 words 17 sentences, voice avocado_v2:vdc_3756 speed135, 62.269s, 1868 frames, words scale 0.9443. Mix -14.0 LUFS, true peak -1.2 dBTP, music +3 / SFX -6.
+- Shots: 0-284 hook crate golden, 284-619 walk to fighter, 619-958 bailout, 958-1123 hospital escape, 1123-1355 radio/refusal, 1355-1462 leg drop, 1462-1604 courier analogy, 1604-1717 Colditz, 1717-1868 callback golden.
+- On finish verify exactly 1868 frames, 1440x2560, 30fps, ending, blackdetect; save out/bader/video.mp4; Release v1.0; numbered delivery + Drive "3D 2k shorts" + title/hashtags. Then Vavilov next.

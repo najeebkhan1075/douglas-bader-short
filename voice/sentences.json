@@ -1,0 +1,126 @@
+{
+ "full_duration": 62.268625,
+ "sentence_sum_raw": 65.944667,
+ "scale": 0.944255659066411,
+ "sentences": [
+  {
+   "sentence": "In nineteen forty-one, enemy pilots politely asked Britain to parachute a spare leg to their prisoner.",
+   "start": 0.0,
+   "end": 5.695,
+   "duration": 5.695,
+   "words": 16
+  },
+  {
+   "sentence": "The prisoner was Douglas Bader, and he was already planning to escape.",
+   "start": 5.695,
+   "end": 9.46,
+   "duration": 3.765,
+   "words": 12
+  },
+  {
+   "sentence": "Bader had lost both legs in a flying crash in nineteen thirty-one.",
+   "start": 9.46,
+   "end": 13.225,
+   "duration": 3.765,
+   "words": 12
+  },
+  {
+   "sentence": "He learned to walk, dance and fly with artificial legs, then fought his way back into the Royal Air Force.",
+   "start": 13.225,
+   "end": 16.71,
+   "duration": 3.485,
+   "words": 20
+  },
+  {
+   "sentence": "By nineteen forty-one he commanded a Spitfire wing.",
+   "start": 16.71,
+   "end": 20.643,
+   "duration": 3.933,
+   "words": 8
+  },
+  {
+   "sentence": "On the ninth of August, his aircraft was brought down over France.",
+   "start": 20.643,
+   "end": 24.212,
+   "duration": 3.569,
+   "words": 12
+  },
+  {
+   "sentence": "As he bailed out, his right artificial leg stayed trapped, until its strap snapped.",
+   "start": 24.212,
+   "end": 27.781,
+   "duration": 3.569,
+   "words": 14
+  },
+  {
+   "sentence": "He was captured and taken to hospital at Saint-Omer.",
+   "start": 27.781,
+   "end": 31.938,
+   "duration": 4.157,
+   "words": 9
+  },
+  {
+   "sentence": "Luckily, German soldiers found the battered leg in a field and repaired it.",
+   "start": 31.938,
+   "end": 34.388,
+   "duration": 2.45,
+   "words": 13
+  },
+  {
+   "sentence": "Unluckily for them, Bader used it to climb down a rope of bedsheets and escape.",
+   "start": 34.388,
+   "end": 37.425,
+   "duration": 3.037,
+   "words": 15
+  },
+  {
+   "sentence": "He was recaptured, but the Germans still radioed Britain: send a new leg by parachute, and the delivery aircraft would get safe passage.",
+   "start": 37.425,
+   "end": 42.169,
+   "duration": 4.744,
+   "words": 23
+  },
+  {
+   "sentence": "Britain refused the propaganda gift.",
+   "start": 42.169,
+   "end": 45.151,
+   "duration": 2.982,
+   "words": 5
+  },
+  {
+   "sentence": "Instead, on the nineteenth of August, a Blenheim bomber dropped the crated leg by parachute during a bombing mission.",
+   "start": 45.151,
+   "end": 48.72,
+   "duration": 3.569,
+   "words": 19
+  },
+  {
+   "sentence": "It was like a courier delivering one spare shoe, except both armies were watching the doorstep.",
+   "start": 48.72,
+   "end": 53.464,
+   "duration": 4.744,
+   "words": 16
+  },
+  {
+   "sentence": "Bader kept trying to escape, so his captors eventually confiscated his legs at night and locked him in Colditz until nineteen forty-five.",
+   "start": 53.464,
+   "end": 57.229,
+   "duration": 3.765,
+   "words": 22
+  },
+  {
+   "sentence": "They gave him a leg so he could walk.",
+   "start": 57.229,
+   "end": 60.406,
+   "duration": 3.177,
+   "words": 9
+  },
+  {
+   "sentence": "Bader treated every leg they returned as escape equipment.",
+   "start": 60.406,
+   "end": 62.269,
+   "duration": 1.862,
+   "words": 9
+  }
+ ]
+}
