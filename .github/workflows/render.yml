@@ -1,0 +1,110 @@
+name: Render Douglas Bader (2K)
+on:
+  workflow_dispatch:
+
+jobs:
+  render-chunks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: "00", start: 0,    end: 93 }
+          - { name: "01", start: 94,   end: 187 }
+          - { name: "02", start: 188,  end: 281 }
+          - { name: "03", start: 282,  end: 375 }
+          - { name: "04", start: 376,  end: 469 }
+          - { name: "05", start: 470,  end: 563 }
+          - { name: "06", start: 564,  end: 657 }
+          - { name: "07", start: 658,  end: 751 }
+          - { name: "08", start: 752,  end: 844 }
+          - { name: "09", start: 845,  end: 937 }
+          - { name: "10", start: 938,  end: 1030 }
+          - { name: "11", start: 1031, end: 1123 }
+          - { name: "12", start: 1124, end: 1216 }
+          - { name: "13", start: 1217, end: 1309 }
+          - { name: "14", start: 1310, end: 1402 }
+          - { name: "15", start: 1403, end: 1495 }
+          - { name: "16", start: 1496, end: 1588 }
+          - { name: "17", start: 1589, end: 1681 }
+          - { name: "18", start: 1682, end: 1774 }
+          - { name: "19", start: 1775, end: 1867 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: remotion/package-lock.json
+      - name: Install deps
+        working-directory: remotion
+        run: npm ci
+      - name: Cache Chrome Headless Shell
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/remotion
+          key: remotion-chrome-${{ runner.os }}
+      - name: Bundle
+        working-directory: remotion
+        run: node scripts/bundle-only.mjs
+      - name: Render frames ${{ matrix.start }}-${{ matrix.end }}
+        working-directory: remotion
+        env:
+          CHUNK_START: ${{ matrix.start }}
+          CHUNK_END: ${{ matrix.end }}
+          SCALE: "1.333333"
+        run: node scripts/render-frames.mjs
+      - name: Upload chunk frames
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.name }}
+          path: remotion/out/frames
+          retention-days: 3
+          if-no-files-found: error
+
+  stitch:
+    needs: render-chunks
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download all chunk frames
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: frames-dl
+          merge-multiple: true
+      - name: Verify frame count
+        run: |
+          ls frames-dl | wc -l
+          ls frames-dl | head
+          ls frames-dl | tail
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Stitch + mux audio (2K)
+        run: |
+          mkdir -p out
+          ffmpeg -y -framerate 30 -i frames-dl/%05d.png -i audio/mix.wav \
+            -map 0:v -map 1:a \
+            -c:v libx264 -pix_fmt yuv420p -r 30 -crf 17 -preset medium \
+            -c:a aac -b:a 192k -shortest \
+            -movflags +faststart out/bader-video.mp4
+          ffprobe -v error -show_entries stream=width,height,r_frame_rate,codec_name -show_entries format=duration -of default=noprint_wrappers=1 out/bader-video.mp4
+          ls -lh out/bader-video.mp4
+      - name: QA stills + loudness
+        run: |
+          mkdir -p out/bader/qa
+          for t in 3 15 30 45 60; do
+            ffmpeg -y -ss $t -i out/bader-video.mp4 -frames:v 1 out/bader/qa/qa-$t.png
+          done
+          ffmpeg -i out/bader-video.mp4 -vn -af volumedetect -f null - 2>&1 | grep -E "mean_volume|max_volume" || true
+      - name: Upload final video
+        uses: actions/upload-artifact@v4
+        with:
+          name: bader-final
+          path: |
+            out/bader-video.mp4
+            out/bader/qa/*.png
+          retention-days: 14
+          if-no-files-found: error
